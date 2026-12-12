@@ -2,7 +2,7 @@
 
 A practical, beginner-friendly course for learning Vite from project setup through configuration, plugins, production builds, deployment, and advanced integrations. It focuses on understanding the workflow, not memorizing configuration values.
 
-> **Progress:** 25 of 34 chapters completed. Completed chapters include explanations, examples, exercises, challenges, answers, and references.
+> **Progress:** 26 of 34 chapters completed. Completed chapters include explanations, examples, exercises, challenges, answers, and references.
 
 ## Who this is for
 
@@ -66,7 +66,7 @@ npm run preview
 | [Backend Integration and Build Manifest](./chapters/023-backend-integration-and-build-manifest.md) | Backend Integration and Build Manifest | Complete |
 | [Previewing and Deploying Vite Apps](./chapters/024-previewing-and-deploying-vite-apps.md) | Previewing and Deploying Vite Apps | Complete |
 | [Base Paths and Static Hosting](./chapters/025-base-paths-and-static-hosting.md) | Base Paths and Static Hosting | Complete |
-| [performance and build optimization](./chapters/026-performance-and-build-optimization.md) | performance and build optimization | Planned |
+| [Performance and Build Optimization](./chapters/026-performance-and-build-optimization.md) | Performance and Build Optimization | Complete |
 | [testing and tooling integration](./chapters/027-testing-and-tooling-integration.md) | testing and tooling integration | Planned |
 | [monorepos and workspaces](./chapters/028-monorepos-and-workspaces.md) | monorepos and workspaces | Planned |
 | [accessibility security and content security policy](./chapters/029-accessibility-security-and-content-security-policy.md) | accessibility security and content security policy | Planned |
