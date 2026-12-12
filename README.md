@@ -2,7 +2,7 @@
 
 A practical, beginner-friendly course for learning Vite from project setup through configuration, plugins, production builds, deployment, and advanced integrations. It focuses on understanding the workflow, not memorizing configuration values.
 
-> **Progress:** 23 of 34 chapters completed. Completed chapters include explanations, examples, exercises, challenges, answers, and references.
+> **Progress:** 24 of 34 chapters completed. Completed chapters include explanations, examples, exercises, challenges, answers, and references.
 
 ## Who this is for
 
@@ -64,7 +64,7 @@ npm run preview
 | [Web Workers and Worker Builds](./chapters/021-web-workers-and-worker-builds.md) | Web Workers and Worker Builds | Complete |
 | [Server-Side Rendering Fundamentals](./chapters/022-server-side-rendering-fundamentals.md) | Server-Side Rendering Fundamentals | Complete |
 | [Backend Integration and Build Manifest](./chapters/023-backend-integration-and-build-manifest.md) | Backend Integration and Build Manifest | Complete |
-| [previewing and deploying vite apps](./chapters/024-previewing-and-deploying-vite-apps.md) | previewing and deploying vite apps | Planned |
+| [Previewing and Deploying Vite Apps](./chapters/024-previewing-and-deploying-vite-apps.md) | Previewing and Deploying Vite Apps | Complete |
 | [base paths and static hosting](./chapters/025-base-paths-and-static-hosting.md) | base paths and static hosting | Planned |
 | [performance and build optimization](./chapters/026-performance-and-build-optimization.md) | performance and build optimization | Planned |
 | [testing and tooling integration](./chapters/027-testing-and-tooling-integration.md) | testing and tooling integration | Planned |
