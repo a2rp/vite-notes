@@ -2,7 +2,7 @@
 
 A practical, beginner-friendly course for learning Vite from project setup through configuration, plugins, production builds, deployment, and advanced integrations. It focuses on understanding the workflow, not memorizing configuration values.
 
-> **Progress:** 3 of 34 chapters completed. Completed chapters include explanations, examples, exercises, challenges, answers, and references.
+> **Progress:** 4 of 34 chapters completed. Completed chapters include explanations, examples, exercises, challenges, answers, and references.
 
 ## Who this is for
 
@@ -44,7 +44,7 @@ npm run preview
 | [Vite Overview and Development Model](./chapters/001-vite-overview-and-development-model.md) | Vite Overview and Development Model | Complete |
 | [Prerequisites and Project Setup](./chapters/002-prerequisites-and-project-setup.md) | Prerequisites and Project Setup | Complete |
 | [Project Structure and the HTML Entry](./chapters/003-project-structure-and-html-entry.md) | Project Structure and the HTML Entry | Complete |
-| [cli commands and npm scripts](./chapters/004-cli-commands-and-npm-scripts.md) | cli commands and npm scripts | Planned |
+| [CLI Commands and npm Scripts](./chapters/004-cli-commands-and-npm-scripts.md) | CLI Commands and npm Scripts | Complete |
 | [development server and hot module replacement](./chapters/005-development-server-and-hot-module-replacement.md) | development server and hot module replacement | Planned |
 | [javascript modules and typescript](./chapters/006-javascript-modules-and-typescript.md) | javascript modules and typescript | Planned |
 | [css imports and preprocessors](./chapters/007-css-imports-and-preprocessors.md) | css imports and preprocessors | Planned |
