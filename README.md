@@ -3,6 +3,7 @@
 A practical, beginner-friendly course for learning Vite from project setup through configuration, plugins, production builds, deployment, and advanced integrations. It focuses on understanding the workflow, not memorizing configuration values.
 
 > **Progress:** 34 of 34 chapters completed. Completed chapters include explanations, examples, exercises, challenges, answers, and references.
+> **Audit:** Every chapter includes exercises, challenges with answer guidance, and references.
 
 ## Who this is for
 
