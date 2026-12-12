@@ -2,7 +2,7 @@
 
 A practical, beginner-friendly course for learning Vite from project setup through configuration, plugins, production builds, deployment, and advanced integrations. It focuses on understanding the workflow, not memorizing configuration values.
 
-> **Progress:** 8 of 34 chapters completed. Completed chapters include explanations, examples, exercises, challenges, answers, and references.
+> **Progress:** 9 of 34 chapters completed. Completed chapters include explanations, examples, exercises, challenges, answers, and references.
 
 ## Who this is for
 
@@ -49,7 +49,7 @@ npm run preview
 | [JavaScript Modules and TypeScript](./chapters/006-javascript-modules-and-typescript.md) | JavaScript Modules and TypeScript | Complete |
 | [CSS Imports and Preprocessors](./chapters/007-css-imports-and-preprocessors.md) | CSS Imports and Preprocessors | Complete |
 | [Static Assets and the Public Directory](./chapters/008-static-assets-and-public-directory.md) | Static Assets and the Public Directory | Complete |
-| [frameworks jsx and official plugins](./chapters/009-frameworks-jsx-and-official-plugins.md) | frameworks jsx and official plugins | Planned |
+| [Frameworks, JSX, and Official Plugins](./chapters/009-frameworks-jsx-and-official-plugins.md) | Frameworks, JSX, and Official Plugins | Complete |
 | [dependencies and package managers](./chapters/010-dependencies-and-package-managers.md) | dependencies and package managers | Planned |
 | [vite configuration fundamentals](./chapters/011-vite-configuration-fundamentals.md) | vite configuration fundamentals | Planned |
 | [modes environment variables and secrets](./chapters/012-modes-environment-variables-and-secrets.md) | modes environment variables and secrets | Planned |
