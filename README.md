@@ -2,7 +2,7 @@
 
 A practical, beginner-friendly course for learning Vite from project setup through configuration, plugins, production builds, deployment, and advanced integrations. It focuses on understanding the workflow, not memorizing configuration values.
 
-> **Progress:** 22 of 34 chapters completed. Completed chapters include explanations, examples, exercises, challenges, answers, and references.
+> **Progress:** 23 of 34 chapters completed. Completed chapters include explanations, examples, exercises, challenges, answers, and references.
 
 ## Who this is for
 
@@ -63,7 +63,7 @@ npm run preview
 | [Library Mode and Publishing Packages](./chapters/020-library-mode-and-publishing-packages.md) | Library Mode and Publishing Packages | Complete |
 | [Web Workers and Worker Builds](./chapters/021-web-workers-and-worker-builds.md) | Web Workers and Worker Builds | Complete |
 | [Server-Side Rendering Fundamentals](./chapters/022-server-side-rendering-fundamentals.md) | Server-Side Rendering Fundamentals | Complete |
-| [backend integration and build manifest](./chapters/023-backend-integration-and-build-manifest.md) | backend integration and build manifest | Planned |
+| [Backend Integration and Build Manifest](./chapters/023-backend-integration-and-build-manifest.md) | Backend Integration and Build Manifest | Complete |
 | [previewing and deploying vite apps](./chapters/024-previewing-and-deploying-vite-apps.md) | previewing and deploying vite apps | Planned |
 | [base paths and static hosting](./chapters/025-base-paths-and-static-hosting.md) | base paths and static hosting | Planned |
 | [performance and build optimization](./chapters/026-performance-and-build-optimization.md) | performance and build optimization | Planned |
