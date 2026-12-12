@@ -2,7 +2,7 @@
 
 A practical, beginner-friendly course for learning Vite from project setup through configuration, plugins, production builds, deployment, and advanced integrations. It focuses on understanding the workflow, not memorizing configuration values.
 
-> **Progress:** 32 of 34 chapters completed. Completed chapters include explanations, examples, exercises, challenges, answers, and references.
+> **Progress:** 33 of 34 chapters completed. Completed chapters include explanations, examples, exercises, challenges, answers, and references.
 
 ## Who this is for
 
@@ -73,7 +73,7 @@ npm run preview
 | [Debugging and Common Troubleshooting](./chapters/030-debugging-and-common-troubleshooting.md) | Debugging and Common Troubleshooting | Complete |
 | [Migration and Upgrade Guidance](./chapters/031-migration-and-upgrade-guidance.md) | Migration and Upgrade Guidance | Complete |
 | [JavaScript API and Programmatic Usage](./chapters/032-javascript-api-and-programmatic-usage.md) | JavaScript API and Programmatic Usage | Complete |
-| [advanced recipes and capstone project](./chapters/033-advanced-recipes-and-capstone-project.md) | advanced recipes and capstone project | Planned |
+| [Advanced Recipes and Capstone Project](./chapters/033-advanced-recipes-and-capstone-project.md) | Advanced Recipes and Capstone Project | Complete |
 | [glossary and reference checklists](./chapters/034-glossary-and-reference-checklists.md) | glossary and reference checklists | Planned |
 
 ## Version awareness
