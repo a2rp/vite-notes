@@ -2,7 +2,7 @@
 
 A practical, beginner-friendly course for learning Vite from project setup through configuration, plugins, production builds, deployment, and advanced integrations. It focuses on understanding the workflow, not memorizing configuration values.
 
-> **Progress:** 30 of 34 chapters completed. Completed chapters include explanations, examples, exercises, challenges, answers, and references.
+> **Progress:** 31 of 34 chapters completed. Completed chapters include explanations, examples, exercises, challenges, answers, and references.
 
 ## Who this is for
 
@@ -71,7 +71,7 @@ npm run preview
 | [Monorepos and Workspaces](./chapters/028-monorepos-and-workspaces.md) | Monorepos and Workspaces | Complete |
 | [Accessibility, Security, and Content Security Policy](./chapters/029-accessibility-security-and-content-security-policy.md) | Accessibility, Security, and Content Security Policy | Complete |
 | [Debugging and Common Troubleshooting](./chapters/030-debugging-and-common-troubleshooting.md) | Debugging and Common Troubleshooting | Complete |
-| [migration and upgrade guidance](./chapters/031-migration-and-upgrade-guidance.md) | migration and upgrade guidance | Planned |
+| [Migration and Upgrade Guidance](./chapters/031-migration-and-upgrade-guidance.md) | Migration and Upgrade Guidance | Complete |
 | [javascript api and programmatic usage](./chapters/032-javascript-api-and-programmatic-usage.md) | javascript api and programmatic usage | Planned |
 | [advanced recipes and capstone project](./chapters/033-advanced-recipes-and-capstone-project.md) | advanced recipes and capstone project | Planned |
 | [glossary and reference checklists](./chapters/034-glossary-and-reference-checklists.md) | glossary and reference checklists | Planned |
