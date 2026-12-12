@@ -2,7 +2,7 @@
 
 A practical, beginner-friendly course for learning Vite from project setup through configuration, plugins, production builds, deployment, and advanced integrations. It focuses on understanding the workflow, not memorizing configuration values.
 
-> **Progress:** 16 of 34 chapters completed. Completed chapters include explanations, examples, exercises, challenges, answers, and references.
+> **Progress:** 17 of 34 chapters completed. Completed chapters include explanations, examples, exercises, challenges, answers, and references.
 
 ## Who this is for
 
@@ -57,7 +57,7 @@ npm run preview
 | [Server Options, Proxy, and HTTPS](./chapters/014-server-options-proxy-and-https.md) | Server Options, Proxy, and HTTPS | Complete |
 | [Multi-Page Applications](./chapters/015-multi-page-applications.md) | Multi-Page Applications | Complete |
 | [Plugin System and Plugin Authoring](./chapters/016-plugin-system-and-plugin-authoring.md) | Plugin System and Plugin Authoring | Complete |
-| [dependency optimization and caching](./chapters/017-dependency-optimization-and-caching.md) | dependency optimization and caching | Planned |
+| [Dependency Optimization and Caching](./chapters/017-dependency-optimization-and-caching.md) | Dependency Optimization and Caching | Complete |
 | [production build and output options](./chapters/018-production-build-and-output-options.md) | production build and output options | Planned |
 | [assets code splitting and preloading](./chapters/019-assets-code-splitting-and-preloading.md) | assets code splitting and preloading | Planned |
 | [library mode and publishing packages](./chapters/020-library-mode-and-publishing-packages.md) | library mode and publishing packages | Planned |
