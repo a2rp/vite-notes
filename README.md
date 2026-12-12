@@ -2,7 +2,7 @@
 
 A practical, beginner-friendly course for learning Vite from project setup through configuration, plugins, production builds, deployment, and advanced integrations. It focuses on understanding the workflow, not memorizing configuration values.
 
-> **Progress:** 18 of 34 chapters completed. Completed chapters include explanations, examples, exercises, challenges, answers, and references.
+> **Progress:** 19 of 34 chapters completed. Completed chapters include explanations, examples, exercises, challenges, answers, and references.
 
 ## Who this is for
 
@@ -59,7 +59,7 @@ npm run preview
 | [Plugin System and Plugin Authoring](./chapters/016-plugin-system-and-plugin-authoring.md) | Plugin System and Plugin Authoring | Complete |
 | [Dependency Optimization and Caching](./chapters/017-dependency-optimization-and-caching.md) | Dependency Optimization and Caching | Complete |
 | [Production Build and Output Options](./chapters/018-production-build-and-output-options.md) | Production Build and Output Options | Complete |
-| [assets code splitting and preloading](./chapters/019-assets-code-splitting-and-preloading.md) | assets code splitting and preloading | Planned |
+| [Assets, Code Splitting, and Preloading](./chapters/019-assets-code-splitting-and-preloading.md) | Assets, Code Splitting, and Preloading | Complete |
 | [library mode and publishing packages](./chapters/020-library-mode-and-publishing-packages.md) | library mode and publishing packages | Planned |
 | [web workers and worker builds](./chapters/021-web-workers-and-worker-builds.md) | web workers and worker builds | Planned |
 | [server side rendering fundamentals](./chapters/022-server-side-rendering-fundamentals.md) | server side rendering fundamentals | Planned |
