@@ -101,6 +101,35 @@ Try to explain each idea without reading the earlier chapters:
 7. Root-relative URLs can point outside the app's mount path.
 8. SPA routes are client-side views; multi-page apps use multiple HTML documents; SSR renders HTML on a server.
 
+## Exercises
+
+### Exercise 1: Pick the right reference
+You need to configure the development server's port. Which reference should you open?
+
+**Answer:** The Vite Server Options reference.
+
+### Exercise 2: Explain public env values
+A teammate puts a private credential in a VITE_ variable. What should you tell them?
+
+**Answer:** VITE_ values can be included in browser code. Move the credential to a server-side environment and rotate it if it was already exposed.
+
+### Exercise 3: Choose where to debug
+An imported image returns 404 only after deployment under a subdirectory. Which topics should you revisit?
+
+**Answer:** Asset handling, base paths, and static hosting configuration.
+
+## Challenges
+
+### Challenge 1: Teach the workflow
+Write a one-page checklist that lets a new developer install, run, test, build, preview, and deploy a Vite project.
+
+**Sample answer:** Include supported Node and package-manager versions, lockfile install, dev script, lint/typecheck/test commands, production build, preview, route and asset checks, environment safety, and deployment base path.
+
+### Challenge 2: Course review
+Pick a small project and explain its entry graph, configuration, environment values, dependency optimization, production output, deployment path, and quality checks.
+
+**Sample completion:** The explanation identifies the HTML entry and imports, justifies each non-default config, treats browser values as public, verifies build output and routes, and documents testing and deployment.
+
 ## Course completion challenge
 
 Choose a small frontend idea and build it from scaffold to deployment. Explain your Vite config, source graph, environment policy, testing, output directory, and hosting path. Then ask another developer to follow your README and reproduce the build.
