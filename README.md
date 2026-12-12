@@ -2,7 +2,7 @@
 
 A practical, beginner-friendly course for learning Vite from project setup through configuration, plugins, production builds, deployment, and advanced integrations. It focuses on understanding the workflow, not memorizing configuration values.
 
-> **Progress:** 17 of 34 chapters completed. Completed chapters include explanations, examples, exercises, challenges, answers, and references.
+> **Progress:** 18 of 34 chapters completed. Completed chapters include explanations, examples, exercises, challenges, answers, and references.
 
 ## Who this is for
 
@@ -58,7 +58,7 @@ npm run preview
 | [Multi-Page Applications](./chapters/015-multi-page-applications.md) | Multi-Page Applications | Complete |
 | [Plugin System and Plugin Authoring](./chapters/016-plugin-system-and-plugin-authoring.md) | Plugin System and Plugin Authoring | Complete |
 | [Dependency Optimization and Caching](./chapters/017-dependency-optimization-and-caching.md) | Dependency Optimization and Caching | Complete |
-| [production build and output options](./chapters/018-production-build-and-output-options.md) | production build and output options | Planned |
+| [Production Build and Output Options](./chapters/018-production-build-and-output-options.md) | Production Build and Output Options | Complete |
 | [assets code splitting and preloading](./chapters/019-assets-code-splitting-and-preloading.md) | assets code splitting and preloading | Planned |
 | [library mode and publishing packages](./chapters/020-library-mode-and-publishing-packages.md) | library mode and publishing packages | Planned |
 | [web workers and worker builds](./chapters/021-web-workers-and-worker-builds.md) | web workers and worker builds | Planned |
