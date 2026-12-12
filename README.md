@@ -2,7 +2,7 @@
 
 A practical, beginner-friendly course for learning Vite from project setup through configuration, plugins, production builds, deployment, and advanced integrations. It focuses on understanding the workflow, not memorizing configuration values.
 
-> **Progress:** 28 of 34 chapters completed. Completed chapters include explanations, examples, exercises, challenges, answers, and references.
+> **Progress:** 29 of 34 chapters completed. Completed chapters include explanations, examples, exercises, challenges, answers, and references.
 
 ## Who this is for
 
@@ -69,7 +69,7 @@ npm run preview
 | [Performance and Build Optimization](./chapters/026-performance-and-build-optimization.md) | Performance and Build Optimization | Complete |
 | [Testing and Tooling Integration](./chapters/027-testing-and-tooling-integration.md) | Testing and Tooling Integration | Complete |
 | [Monorepos and Workspaces](./chapters/028-monorepos-and-workspaces.md) | Monorepos and Workspaces | Complete |
-| [accessibility security and content security policy](./chapters/029-accessibility-security-and-content-security-policy.md) | accessibility security and content security policy | Planned |
+| [Accessibility, Security, and Content Security Policy](./chapters/029-accessibility-security-and-content-security-policy.md) | Accessibility, Security, and Content Security Policy | Complete |
 | [debugging and common troubleshooting](./chapters/030-debugging-and-common-troubleshooting.md) | debugging and common troubleshooting | Planned |
 | [migration and upgrade guidance](./chapters/031-migration-and-upgrade-guidance.md) | migration and upgrade guidance | Planned |
 | [javascript api and programmatic usage](./chapters/032-javascript-api-and-programmatic-usage.md) | javascript api and programmatic usage | Planned |
