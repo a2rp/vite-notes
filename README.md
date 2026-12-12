@@ -2,7 +2,7 @@
 
 A practical, beginner-friendly course for learning Vite from project setup through configuration, plugins, production builds, deployment, and advanced integrations. It focuses on understanding the workflow, not memorizing configuration values.
 
-> **Progress:** 1 of 34 chapters completed. This course is being written one chapter at a time; completed chapters include explanations, examples, exercises, challenges, answers, and references.
+> **Progress:** 2 of 34 chapters completed. Completed chapters include explanations, examples, exercises, challenges, answers, and references.
 
 ## Who this is for
 
@@ -18,10 +18,10 @@ These notes are for learners who know basic HTML, CSS, and JavaScript and want t
 
 ## How to study
 
-1. Read the chapters in order the first time; later, use the contents list as a reference.
-2. Type the examples into a small throwaway project instead of only reading them.
+1. Read chapters in order the first time; later, use the contents list as a reference.
+2. Type examples into a small project instead of only reading them.
 3. Attempt each exercise before opening its answer, then change one value and observe the result.
-4. Use the official documentation for your installed Vite version when an option or default may have changed.
+4. Check documentation for your installed Vite version when an option or default may have changed.
 5. Keep secrets on a server. Any variable exposed to browser code must be treated as public.
 
 ## Prerequisites and setup
@@ -41,8 +41,8 @@ npm run preview
 
 | Chapter | Topic | Status |
 | --- | --- | --- |
-| [1. Vite Overview and Development Model](./chapters/001-vite-overview-and-development-model.md) | 1. Vite Overview and Development Model | Complete |
-| [prerequisites and project setup](./chapters/002-prerequisites-and-project-setup.md) | prerequisites and project setup | Planned |
+| [Vite Overview and Development Model](./chapters/001-vite-overview-and-development-model.md) | Vite Overview and Development Model | Complete |
+| [Prerequisites and Project Setup](./chapters/002-prerequisites-and-project-setup.md) | Prerequisites and Project Setup | Complete |
 | [project structure and html entry](./chapters/003-project-structure-and-html-entry.md) | project structure and html entry | Planned |
 | [cli commands and npm scripts](./chapters/004-cli-commands-and-npm-scripts.md) | cli commands and npm scripts | Planned |
 | [development server and hot module replacement](./chapters/005-development-server-and-hot-module-replacement.md) | development server and hot module replacement | Planned |
@@ -78,7 +78,7 @@ npm run preview
 
 ## Version awareness
 
-Vite evolves, and plugin compatibility or defaults can change between major versions. Examples teach concepts; confirm exact options against the docs for the version in `package.json`. The course will call out version-sensitive behavior where it matters.
+Vite evolves, and plugin compatibility or defaults can change between major versions. Examples teach concepts; confirm exact options against the docs for the version in `package.json`. Version-sensitive behavior is called out where it matters.
 
 ## References
 
