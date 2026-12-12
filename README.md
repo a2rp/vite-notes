@@ -2,7 +2,7 @@
 
 A practical, beginner-friendly course for learning Vite from project setup through configuration, plugins, production builds, deployment, and advanced integrations. It focuses on understanding the workflow, not memorizing configuration values.
 
-> **Progress:** 5 of 34 chapters completed. Completed chapters include explanations, examples, exercises, challenges, answers, and references.
+> **Progress:** 6 of 34 chapters completed. Completed chapters include explanations, examples, exercises, challenges, answers, and references.
 
 ## Who this is for
 
@@ -46,7 +46,7 @@ npm run preview
 | [Project Structure and the HTML Entry](./chapters/003-project-structure-and-html-entry.md) | Project Structure and the HTML Entry | Complete |
 | [CLI Commands and npm Scripts](./chapters/004-cli-commands-and-npm-scripts.md) | CLI Commands and npm Scripts | Complete |
 | [Development Server and Hot Module Replacement](./chapters/005-development-server-and-hot-module-replacement.md) | Development Server and Hot Module Replacement | Complete |
-| [javascript modules and typescript](./chapters/006-javascript-modules-and-typescript.md) | javascript modules and typescript | Planned |
+| [JavaScript Modules and TypeScript](./chapters/006-javascript-modules-and-typescript.md) | JavaScript Modules and TypeScript | Complete |
 | [css imports and preprocessors](./chapters/007-css-imports-and-preprocessors.md) | css imports and preprocessors | Planned |
 | [static assets and public directory](./chapters/008-static-assets-and-public-directory.md) | static assets and public directory | Planned |
 | [frameworks jsx and official plugins](./chapters/009-frameworks-jsx-and-official-plugins.md) | frameworks jsx and official plugins | Planned |
