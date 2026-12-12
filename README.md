@@ -2,7 +2,7 @@
 
 A practical, beginner-friendly course for learning Vite from project setup through configuration, plugins, production builds, deployment, and advanced integrations. It focuses on understanding the workflow, not memorizing configuration values.
 
-> **Progress:** 24 of 34 chapters completed. Completed chapters include explanations, examples, exercises, challenges, answers, and references.
+> **Progress:** 25 of 34 chapters completed. Completed chapters include explanations, examples, exercises, challenges, answers, and references.
 
 ## Who this is for
 
@@ -65,7 +65,7 @@ npm run preview
 | [Server-Side Rendering Fundamentals](./chapters/022-server-side-rendering-fundamentals.md) | Server-Side Rendering Fundamentals | Complete |
 | [Backend Integration and Build Manifest](./chapters/023-backend-integration-and-build-manifest.md) | Backend Integration and Build Manifest | Complete |
 | [Previewing and Deploying Vite Apps](./chapters/024-previewing-and-deploying-vite-apps.md) | Previewing and Deploying Vite Apps | Complete |
-| [base paths and static hosting](./chapters/025-base-paths-and-static-hosting.md) | base paths and static hosting | Planned |
+| [Base Paths and Static Hosting](./chapters/025-base-paths-and-static-hosting.md) | Base Paths and Static Hosting | Complete |
 | [performance and build optimization](./chapters/026-performance-and-build-optimization.md) | performance and build optimization | Planned |
 | [testing and tooling integration](./chapters/027-testing-and-tooling-integration.md) | testing and tooling integration | Planned |
 | [monorepos and workspaces](./chapters/028-monorepos-and-workspaces.md) | monorepos and workspaces | Planned |
