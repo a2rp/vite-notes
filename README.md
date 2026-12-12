@@ -2,7 +2,7 @@
 
 A practical, beginner-friendly course for learning Vite from project setup through configuration, plugins, production builds, deployment, and advanced integrations. It focuses on understanding the workflow, not memorizing configuration values.
 
-> **Progress:** 14 of 34 chapters completed. Completed chapters include explanations, examples, exercises, challenges, answers, and references.
+> **Progress:** 15 of 34 chapters completed. Completed chapters include explanations, examples, exercises, challenges, answers, and references.
 
 ## Who this is for
 
@@ -55,7 +55,7 @@ npm run preview
 | [Modes, Environment Variables, and Secrets](./chapters/012-modes-environment-variables-and-secrets.md) | Modes, Environment Variables, and Secrets | Complete |
 | [Path Aliases and Module Resolution](./chapters/013-path-aliases-and-module-resolution.md) | Path Aliases and Module Resolution | Complete |
 | [Server Options, Proxy, and HTTPS](./chapters/014-server-options-proxy-and-https.md) | Server Options, Proxy, and HTTPS | Complete |
-| [multi page applications](./chapters/015-multi-page-applications.md) | multi page applications | Planned |
+| [Multi-Page Applications](./chapters/015-multi-page-applications.md) | Multi-Page Applications | Complete |
 | [plugin system and plugin authoring](./chapters/016-plugin-system-and-plugin-authoring.md) | plugin system and plugin authoring | Planned |
 | [dependency optimization and caching](./chapters/017-dependency-optimization-and-caching.md) | dependency optimization and caching | Planned |
 | [production build and output options](./chapters/018-production-build-and-output-options.md) | production build and output options | Planned |
